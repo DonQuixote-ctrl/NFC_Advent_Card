@@ -1,0 +1,9 @@
+Item Name	Purpose	Item Source	Quantity	Unit Cost (includes taxes)	Cost
+Printed Circuit Board with Assembly	The entire project, with all components SMT soldered by JLCPCB.	JLCPCB	1	$28.00 (estimate)	$28.00
+Electronic Components					
+NT3H2111 NFC Chip (XQFN-8)	The NFC tag IC that stores the URL and harvests power	LCSC	1	$0.882	$0.882
+220nF Capacitor (C0603)	RF tuning and rectifying capacitor for the NT3H2111's power output	LCSC	1	$0.006	$0.006
+Red LED (0603)	Visual indicator for when the NFC field is active	LCSC	1	$0.010	$0.010
+Green LED (0805)	Second visual indicator for NFC field detection	LCSC	1	$0.011	$0.011
+47Ω Resistors (0603)	Current limiting for each of the parallel LEDs	LCSC	2	$0.001	$0.002
+Subtotal (Components)					$28.91
